@@ -6,7 +6,7 @@ Sent when a NFC card is read
 | Reader ID (8 bits) | Card UID (56 bits) |
 
 A full IP4 UDP packet is
-<table border="1"><thead>
+<table><thead>
 <tr><th>Offsets</th><th>Octet</th><th colspan="8">0</th><th colspan="8">1</th><th colspan="8">2</th><th colspan="8">3</th></tr>
 </thead><tbody align="center">
 <tr><td>0</td><td>0</td><td colspan="32">Source IPv4 Address</td></tr>
@@ -19,7 +19,7 @@ A full IP4 UDP packet is
 </tbody></table>
 
 Example
-<table border="1"><thead>
+<table><thead>
 <tr><th>Offsets</th><th>Octet</th><th colspan="8">0</th><th colspan="8">1</th><th colspan="8">2</th><th colspan="8">3</th></tr>
 </thead><tbody align="center">
 <tr><td>0</td><td>0</td><td colspan="8">192</td><td colspan="8">168</td><td colspan="8">255</td><td colspan="8">110</td></tr>
